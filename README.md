@@ -8,3 +8,4 @@ make.fun entry: One Image: A Friendly Robot Trying to Bake Bread https://make.fu
 
 License: MIT
 Model: muse-spark-1.3
+A flour-dusted robot proudly presents its first lopsided loaf.
